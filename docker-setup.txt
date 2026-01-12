@@ -1,0 +1,31 @@
+==============================================================================
+COMANDOS DOCKER PARA MYESHOP (ORACLE DATABASE)
+==============================================================================
+
+1. CREAR Y ARRANCAR EL CONTENEDOR (Solo la primera vez)
+------------------------------------------------------------------------------
+docker run -d ^
+    --name my_eshop_oracle ^
+    -p 1521:1521 ^
+    -e ORACLE_PASSWORD=Abcd1234$ ^
+    -e ORACLE_PDB=FREEPDB1 ^
+    -v my_eshop_data:/opt/oracle/oradata ^
+    gvenzl/oracle-free:full-faststart
+
+2. ARRANCAR SI YA ESTÁ CREADO (Día a día)
+------------------------------------------------------------------------------
+docker start my_eshop_oracle
+
+3. PARAR EL CONTENEDOR
+------------------------------------------------------------------------------
+docker stop my_eshop_oracle
+
+4. CONECTARSE A LA CONSOLA SQL (SQLPlus)
+------------------------------------------------------------------------------
+docker exec -it my_eshop_oracle sqlplus / as sysdba
+
+5. CONECTARSE DESDE ORACLE SQL DEVELOPER / DBEAVER
+------------------------------------------------------------------------------
+URL:      jdbc:oracle:thin:@localhost:1521/FREEPDB1
+Usuario:  MYESHOP_APP
+Pass:     AppPass123$
