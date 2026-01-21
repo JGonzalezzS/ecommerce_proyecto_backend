@@ -1,0 +1,7 @@
+Trabajo realizado por:
+ - Juan Ramón González 
+ - Alejandro Navarro Ortiz
+
+ Enlace repositorio GitHub del BACKEND: https://github.com/JGonzalezzS/ecommerce_proyecto_backend
+ Enlace repositorio GitHub del FRONTEND: https://github.com/JGonzalezzS/ecommerce_proyecto
+ 
