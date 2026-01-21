@@ -7,6 +7,12 @@ import org.springframework.stereotype.Controller;
 
 import java.util.List;
 
+/**
+ * Controlador para la gestión de artículos en el sistema.
+ * Actúa como intermediario entre la capa de servicio y la interfaz de usuario.
+ * * @author Juan Ramón González Sobero
+ */
+
 @Controller
 public class ArticuloController {
 

@@ -8,6 +8,13 @@ import org.springframework.stereotype.Repository;
 
 import java.util.Optional;
 
+/**
+ * Capa de repositorio encargada de la persistencia de datos para los Clientes.
+ * Gestiona las consultas personalizadas mediante JPQL y métodos derivados para 
+ * interactuar con la tabla de clientes y sus datos fiscales en Oracle.
+ * * @author Alejandro Navarro Ortiz
+ */
+
 @Repository
 public interface ClienteRepository extends JpaRepository<Cliente, String> {
 

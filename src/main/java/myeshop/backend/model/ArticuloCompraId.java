@@ -6,6 +6,13 @@ import lombok.*;
 
 import java.io.Serializable;
 
+/**
+ * Clase que representa la clave primaria compuesta para la entidad ArticuloCompra.
+ * Vincula de forma única una compra con un artículo específico en la base de datos Oracle.
+ * * @author Alejandro Navarro Ortiz
+ * @version 1.0
+ */
+
 @Embeddable
 @Data
 @NoArgsConstructor

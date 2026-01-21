@@ -12,6 +12,13 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Collectors;
 
+/**
+ * Capa de servicio encargada de la lógica de negocio para el procesamiento de pedidos.
+ * Gestiona las transacciones, la validación de stock de artículos y la 
+ * comunicación entre los repositorios de Clientes, Artículos y Compras con sus DTOs.
+ * * @author Juan Ramón González Sobero
+ */
+
 @Service
 public class CompraService {
 

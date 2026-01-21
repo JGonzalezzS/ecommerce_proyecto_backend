@@ -9,6 +9,13 @@ import org.springframework.stereotype.Repository;
 import java.util.List;
 import java.util.Optional;
 
+/**
+ * Capa de repositorio encargada de la persistencia de las Compras y sus detalles.
+ * Implementa consultas optimizadas para evitar el problema de N+1, recuperando
+ * cabeceras y líneas de pedido en una única transacción hacia la base de datos.
+ * * @author Juan Ramón González Sobero
+ */
+
 @Repository
 public interface CompraRepository extends JpaRepository<Compra, Integer> {
 

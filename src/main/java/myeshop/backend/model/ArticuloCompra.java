@@ -5,6 +5,12 @@ import lombok.*;
 
 import java.math.BigDecimal;
 
+/**
+ * Entidad que representa la línea de detalle de una compra (tabla intermedia).
+ * Almacena la relación entre artículos y pedidos con precio congelado.
+ * * @author Juan Ramón González Sobero
+ */
+
 @Entity
 @Table(name = "articulo_compra")
 @Data

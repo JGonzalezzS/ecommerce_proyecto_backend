@@ -10,6 +10,13 @@ import org.springframework.transaction.annotation.Transactional;
 import java.util.List;
 import java.util.stream.Collectors;
 
+/**
+ * Capa de servicio encargada de la lógica de negocio para la gestión de artículos.
+ * Controla la creación de nuevos productos y la transformación de entidades
+ * a objetos de transferencia de datos (DTO) para el catálogo.
+ * * @author Juan Ramón González Sobero
+ */
+
 @Service
 public class ArticuloService {
 

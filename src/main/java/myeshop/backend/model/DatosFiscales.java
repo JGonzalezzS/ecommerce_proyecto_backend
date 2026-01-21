@@ -3,6 +3,11 @@ package myeshop.backend.model;
 import jakarta.persistence.*;
 import lombok.*;
 
+/**
+ * Clase que gestiona información sensible/fiscal o estados del proceso.
+ * * @author Alejandro Navarro Ortiz
+ */
+
 @Entity
 @Table(name = "datos_fiscales")
 @Data

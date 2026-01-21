@@ -8,6 +8,12 @@ import org.springframework.stereotype.Controller;
 
 import java.util.List;
 
+/**
+ * Controlador encargado de gestionar las peticiones relacionadas con los clientes.
+ * Permite el registro de nuevos usuarios y la consulta del listado general.
+ * * @author Alejandro Navarro Ortiz
+ */
+
 @Controller
 public class ClienteController {
 

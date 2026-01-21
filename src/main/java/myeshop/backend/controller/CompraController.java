@@ -6,6 +6,12 @@ import myeshop.backend.service.CompraService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 
+/**
+ * Controlador dedicado a la gestión del proceso de compras.
+ * Orquestra la recepción de pedidos y devuelve la confirmación del ticket generado.
+ * * @author Juan Ramón González Sobero
+ */
+
 @Controller
 public class CompraController {
 

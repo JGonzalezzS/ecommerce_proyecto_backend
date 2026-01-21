@@ -12,6 +12,13 @@ import org.springframework.transaction.annotation.Transactional;
 import java.util.List;
 import java.util.stream.Collectors;
 
+/**
+ * Capa de servicio encargada de la lógica de negocio para la gestión de clientes.
+ * Gestiona el registro de usuarios asegurando la integridad de los datos fiscales
+ * y validando que no existan duplicados por NIF en el sistema.
+ * * @author Alejandro Navarro Ortiz
+ */
+
 @Service
 public class ClienteService {
 

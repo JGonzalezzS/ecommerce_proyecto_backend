@@ -8,6 +8,12 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * Entidad que representa un pedido realizado por un cliente.
+ * Gestiona el estado del envío y la fecha de creación.
+ * * @author Juan Ramón González Sobero
+ */
+
 @Entity
 @Table(name = "compras")
 @Data

@@ -8,6 +8,12 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * Entidad que representa a un cliente registrado en el sistema.
+ * Incluye relaciones con sus datos fiscales y su histórico de compras.
+ * * @author Alejandro Navarro Ortiz
+ */
+
 @Entity
 @Table(name = "clientes")
 @Data // Genera Getters, Setters, ToString, Equals, HashCode

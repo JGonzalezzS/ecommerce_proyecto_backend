@@ -5,6 +5,11 @@ import lombok.*;
 
 import java.math.BigDecimal;
 
+/**
+ * Entidad que representa un producto en el catálogo de la base de datos Oracle.
+ * * @author Alejandro Navarro Ortiz
+ */
+
 @Entity
 @Table(name = "articulos")
 @Data
